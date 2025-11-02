@@ -27,7 +27,7 @@ export const ModalSettings = ({ handleClick }: { handleClick: () => void }) => {
                         </div>
                         <p className="lbl2">Кол-во фишек подряд для победы</p>
                         <div className="winCondition">
-                                <button className="btn" onClick={()=>dispatch(setWinCondition("+"))}>-</button>
+                                <button className="btn" onClick={()=>dispatch(setWinCondition("-"))}>-</button>
                             <label className="lbl">{winCondition}</label>
                                 <button className="btn" onClick={()=>dispatch(setWinCondition("+"))}>+</button>
                         </div>

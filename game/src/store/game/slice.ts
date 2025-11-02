@@ -28,29 +28,39 @@ const gameSlice = createSlice({
             state.modalSettings = true;
         },
         setFieldSize: (state, action) => {
-            if (action.payload == "+" && state.fieldSize <= 10 && state.fieldSize >= 4) {
-                state.fieldSize++
-                const rows = state.fieldSize - 1;
-                const columns = state.fieldSize;
-                state.matrix = Array(rows).fill(0).map(() =>
-                    Array(columns).fill(0)
-                );
+            if (action.payload == "+" && state.fieldSize < 10) {
+                if (state.fieldSize < 11) {
+                    state.fieldSize++
+                    const rows = state.fieldSize - 1;
+                    const columns = state.fieldSize;
+                    state.matrix = Array(rows).fill(0).map(() =>
+                        Array(columns).fill(0)
+                    );
+                }
             }
-            if (action.payload == "-" && state.fieldSize <= 10 && state.fieldSize >= 4) {
-                state.fieldSize--
-                const rows = state.fieldSize - 1;
-                const columns = state.fieldSize;
-                state.matrix = Array(rows).fill(0).map(() =>
-                    Array(columns).fill(0)
-                )
+            if (action.payload == "-") {
+                if (state.fieldSize > 4) {
+                    state.fieldSize--
+                    const rows = state.fieldSize - 1;
+                    const columns = state.fieldSize;
+                    state.matrix = Array(rows).fill(0).map(() =>
+                        Array(columns).fill(0)
+                    )
+                }
+
+
             }
         },
         setWinCondition: (state, action) => {
-            if (action.payload == "+" && state.winCondition <= 8 && state.winCondition >= 2) {
-                state.winCondition++
+            if (action.payload == "+") {
+                if (state.winCondition < 10) {
+                    state.winCondition++
+                }
             }
-            if (action.payload == "-" && state.winCondition <= 8 && state.winCondition >= 2) {
-                state.winCondition--
+            if (action.payload == "-") {
+                if (state.winCondition > 2) {
+                    state.winCondition--
+                }
             }
         },
 
