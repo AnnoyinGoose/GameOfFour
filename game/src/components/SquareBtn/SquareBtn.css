@@ -1,0 +1,20 @@
+.sbutton {
+    aspect-ratio: 1 / 1;
+    min-width: 100%;
+    font-size: 3vw;
+    font-family: fantasy;
+    background-color: rgb(113, 182, 207);
+    z-index: 100;
+    border: 4px solid;
+    border-radius: 20px;
+    border-color: rgb(144, 189, 206);
+    align-content: center;
+}
+
+.sbutton:hover {
+    box-shadow: 5px 5px 10px rgba(62, 216, 196, 0.5);
+}
+
+.sbutton:focus {
+    background-color: #58aecd;
+}

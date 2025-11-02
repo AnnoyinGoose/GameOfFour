@@ -1,0 +1,50 @@
+.background {
+    position: absolute;
+    height: 110vw;
+    width: 110%;
+    background-color: rgba(1, 1, 1, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainfield {
+    position: relative;
+    border: 4px solid;
+    border-radius: 20px;
+    border-color: white;
+    width: 40%;
+    height: 22%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.header {
+    background-color: #3ed8c4;
+    border: 4px solid;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-color: white;
+    width: 99%;
+    height: 20%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.txt {
+    font-family: fantasy;
+    font-size: 3vw;
+    align-self: center;
+}
+
+.msg {
+    font-family: fantasy;
+    font-size: 3vw;
+}

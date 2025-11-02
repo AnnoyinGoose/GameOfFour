@@ -1,0 +1,126 @@
+.background {
+    position: absolute;
+    height: 110vw;
+    width: 110%;
+    background-color: rgba(1, 1, 1, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.mainfield {
+    position: relative;
+    border: 4px solid;
+    border-radius: 20px;
+    border-color: white;
+    width: 50%;
+    height: fit-content;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.btn{
+    aspect-ratio: 1;
+    width: 50px;
+    height:50px;
+        font-size: 2rem;
+    font-family: fantasy;
+    background-color: rgb(113, 182, 207);
+    z-index: 100;
+    border: 4px solid;
+    border-radius: 20px;
+    border-color: rgb(144, 189, 206);
+    align-content: center;
+}
+.btn:hover {
+    box-shadow: 5px 5px 10px rgba(62, 216, 196, 0.5);
+}
+
+.btn:focus {
+    background-color: #58aecd;
+}
+.lbl{
+    border: 4px solid;
+    border-radius: 20px;
+    border-color: rgb(144, 189, 206);
+    font-size: 3vw;
+    font-family: fantasy;
+    min-width: 100px;
+    min-height: 30px;
+        color: white;
+    background-color: #58aecd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lbl2{
+    border: 4px solid;
+    border-radius: 20px;
+    border-color: rgb(144, 189, 206);
+    font-size: 3vw;
+    font-family: fantasy;
+    min-width: 100px;
+    min-height: 30px;
+    width: 90%;
+    margin-left:  20px;
+    margin-right: 20px;
+        color: white;
+    background-color: #3ed8c4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.settings{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 30px;
+    padding: 10px;
+}
+.field{
+    /* height: fit-content; */
+    /* width: fit-content; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    justify-content: space-around;
+}
+.winCondition{
+        display: flex;
+    flex-direction: row;
+        align-items: center;
+    gap: 30px;
+    justify-content: space-around;
+    padding-bottom: 20px;
+}
+.header {
+    background-color: #3ed8c4;
+    border: 4px solid;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-color: white;
+    width: 99%;
+    height: 20%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.txt {
+    font-family: fantasy;
+    font-size: 3vw;
+    align-self: center;
+}
+.msg{
+    font-family: fantasy;
+    font-size: 3vw;
+}
